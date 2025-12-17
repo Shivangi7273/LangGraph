@@ -19,3 +19,8 @@ faiss-cpu
 sentence_transformers
 langchain-openai
 openai
+langchain_google_genai
+langchain_groq
+youtube_search
+chains
+langgraph
